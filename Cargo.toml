@@ -1,0 +1,24 @@
+[package]
+name = "rivetmap"
+version = "0.1.0"
+edition = "2024"
+description = "Adaptive bucketized-cuckoo hash map on a SwissTable-style metadata plane"
+license = "MIT"
+repository = "https://github.com/consistent-milk12/rivetmap"
+keywords = ["hashmap", "hashtable", "open-addressing", "data-structures"]
+categories = ["data-structures"]
+
+[features]
+default = []
+probe-stats = []
+serde = []
+
+[dev-dependencies]
+hashbrown = "0.17.1"
+divan = { version = "0.1.21" }
+rand = "0.10.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

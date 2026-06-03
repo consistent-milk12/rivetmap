@@ -12,6 +12,7 @@ mod map;
 mod probe;
 mod raw;
 mod resize;
+mod sealed;
 mod util;
 
 use std::borrow::Borrow;
